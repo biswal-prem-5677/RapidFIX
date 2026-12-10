@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/RapidFIX/main/assets/banner.svg" alt="RapidFix" width="100%"/></p>
+
 # RapidFix: 24/7 Emergency Home Services (making of)
 
 A conversion-focused website for a **fictional** emergency home-services company: plumbing, HVAC, roofing, electrical and 18 more trades, with a booking flow, a parts shop with delivery, live technician tracking, customer accounts, a dispatcher console, and a Google Sheets backend with Stripe payments and Twilio messages.
